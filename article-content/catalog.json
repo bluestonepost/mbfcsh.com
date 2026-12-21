@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "stop-blaming-employees-for-predictable-organizational-failures",
+    "title": "Stop Blaming Employees for Predictable Organizational Failures",
+    "subtitle": "Why organizational conditions often matter more than individual intentions.",
+    "summary": "When the same problems recur with different people, examine the organizational conditions that make those problems likely.",
+    "date": null,
+    "books": [
+      3,
+      4
+    ],
+    "tags": [
+      "Accountability",
+      "Systems Thinking",
+      "Leadership",
+      "Root Cause Analysis",
+      "Organizational Effectiveness"
+    ],
+    "kind": "overview",
+    "cover": null,
+    "coverAlt": null,
+    "medium": null
+  },
+  {
+    "slug": "why-more-information-does-not-always-lead-to-better-decisions",
+    "title": "Why More Information Does Not Always Lead to Better Decisions",
+    "subtitle": "Knowing what matters, when it matters and when enough is enough.",
+    "summary": "More reports and data do not necessarily improve judgment. Relevance, timing and perspective matter.",
+    "date": "2026-12-16",
+    "books": [
+      2,
+      3
+    ],
+    "tags": [
+      "Decision-Making",
+      "Judgment",
+      "Information",
+      "Risk",
+      "Systems Thinking"
+    ],
+    "kind": "overview",
+    "cover": null,
+    "coverAlt": null,
+    "medium": "https://mbfcsh.medium.com/why-more-information-does-not-always-lead-to-better-decisions-e296ee30faed"
+  },
+  {
+    "slug": "a-good-decision-can-produce-a-bad-outcome",
+    "title": "A Good Decision Can Produce a Bad Outcome",
+    "subtitle": "Why judging decisions by their outcomes can undermine organizational performance.",
+    "summary": "Distinguish the quality of judgment from the eventual result to encourage responsible decisions and meaningful learning.",
+    "date": "2026-12-14",
+    "books": [
+      2,
+      4
+    ],
+    "tags": [
+      "Decision-Making",
+      "Judgment",
+      "Accountability",
+      "Risk",
+      "Leadership"
+    ],
+    "kind": "overview",
+    "cover": null,
+    "coverAlt": null,
+    "medium": "https://mbfcsh.medium.com/a-good-decision-can-produce-a-bad-outcome-1690f7317db8"
+  },
+  {
+    "slug": "the-hidden-cost-of-organizational-complexity",
+    "title": "The Hidden Cost of Organizational Complexity",
+    "subtitle": "How yesterday’s solutions quietly become today’s obstacles.",
+    "summary": "Challenge inherited meetings, reports, approvals and procedures to uncover friction that has become accepted as normal.",
+    "date": "2026-12-09",
+    "books": [
+      1,
+      3
+    ],
+    "tags": [
+      "Organizational Effectiveness",
+      "Waste Elimination",
+      "Systems Thinking",
+      "Process Improvement",
+      "Productivity"
+    ],
+    "kind": "overview",
+    "cover": null,
+    "coverAlt": null,
+    "medium": "https://mbfcsh.medium.com/the-hidden-cost-of-organizational-complexity-1700c47c61e2"
+  },
+  {
+    "slug": "when-continuous-improvement-makes-things-worse",
+    "title": "When Continuous Improvement Makes Things Worse",
+    "subtitle": "Not every improvement initiative improves the organization.",
+    "summary": "An initiative can improve one measure while making the organization less effective overall.",
+    "date": "2026-12-07",
+    "books": [
+      1,
+      3
+    ],
+    "tags": [
+      "Continuous Improvement",
+      "Systems Thinking",
+      "KPIs",
+      "Productivity",
+      "Trade-Offs"
+    ],
+    "kind": "overview",
+    "cover": null,
+    "coverAlt": null,
+    "medium": "https://mbfcsh.medium.com/when-continuous-improvement-makes-things-worse-27c2383bef1a"
+  },
+  {
+    "slug": "six-questions-every-improvement-initiative-should-answer",
+    "title": "Six Questions Every Improvement Initiative Should Answer",
+    "subtitle": "Before investing time, money and effort in organizational change, establish what improvement actually means.",
+    "summary": "Evaluate proposed improvements against the six complementary MBFC + SH dimensions before committing resources.",
+    "date": "2026-12-02",
+    "books": [
+      1,
+      2
+    ],
+    "tags": [
+      "Continuous Improvement",
+      "Decision-Making",
+      "Trade-Offs",
+      "Quality",
+      "Safety"
+    ],
+    "kind": "overview",
+    "cover": null,
+    "coverAlt": null,
+    "medium": "https://mbfcsh.medium.com/six-questions-every-improvement-initiative-should-answer-ce6fb2262548"
+  },
+  {
+    "slug": "why-lean-six-sigma-and-other-management-methods-need-a-common-language",
+    "title": "Why Lean, Six Sigma and Other Management Methods Need a Common Language",
+    "subtitle": "How six dimensions of improvement connect established management methodologies into a unified framework for organizational performance.",
+    "summary": "Connect established improvement methods through a shared understanding of value, friction and overall performance.",
+    "date": "2026-11-30",
+    "books": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "tags": [
+      "Continuous Improvement",
+      "Lean",
+      "Six Sigma",
+      "Theory of Constraints",
+      "Systems Thinking"
+    ],
+    "kind": "overview",
+    "cover": null,
+    "coverAlt": null,
+    "medium": "https://mbfcsh.medium.com/why-lean-six-sigma-and-other-management-methods-need-a-common-language-3ee8481ec9dc"
+  },
+  {
+    "slug": "the-problem-is-not-a-shortage-of-management-ideas",
+    "title": "The Problem Is Not a Shortage of Management Ideas",
+    "subtitle": "Why connecting what we already know may be more valuable than discovering another management method.",
+    "summary": "Better connections between existing management principles can be more useful than adding another methodology.",
+    "date": "2026-11-27",
+    "books": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "tags": [
+      "Organizational Effectiveness",
+      "Leadership",
+      "Decision-Making",
+      "Continuous Improvement",
+      "Systems Thinking"
+    ],
+    "kind": "overview",
+    "cover": null,
+    "coverAlt": null,
+    "medium": "https://mbfcsh.medium.com/the-problem-is-not-a-shortage-of-management-ideas-15b7a8abcfe9"
+  }
+]
