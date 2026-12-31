@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "timezone": "America/Los_Angeles",
+  "publicationTime": "05:30",
+  "posts": [
+    {
+      "title": "Lean and MBFC + SH: From Waste Reduction to Whole-System Improvement",
+      "date": "2027-09-27",
+      "caption": "Lean and MBFC + SH: From Waste Reduction to Whole-System Improvement\n\nLean helps us see how work creates value and where waste occurs. The MBFC + SH decision lens asks what will become better when the waste is removed—and what else might change.\n\nThe first article in Many Methods. Common Direction. explores how the approaches reinforce one another.\n\nRead the full article: https://mbfcsh.com/article-lean-and-mbfc-sh-from-waste-reduction-to-whole-system-improvement.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Lean #ContinuousImprovement #Operations",
+      "coverPath": "images/articles/lean-and-mbfc-sh-from-waste-reduction-to-whole-system-improvement.webp",
+      "articleUrl": "https://mbfcsh.com/article-lean-and-mbfc-sh-from-waste-reduction-to-whole-system-improvement.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "b9ad5b1e9e3da6d692eb33218655a4c22bc13341"
+    },
+    {
+      "title": "Local Rationality",
+      "date": "2027-09-29",
+      "caption": "Local Rationality\n\nPeople can make locally reasonable decisions that produce unreasonable outcomes for the organization. A chapter from Decision Architecture examines how the system makes these decisions possible.\n\nRead the full article: https://mbfcsh.com/article-local-rationality.html\n\nMBFC + SH | Many methods. Common direction.\n\n#OrganizationalDesign #DecisionMaking #Leadership",
+      "coverPath": "images/articles/local-rationality.webp",
+      "articleUrl": "https://mbfcsh.com/article-local-rationality.html",
+      "coverTheme": "dark teal",
+      "coverSha": "7440340daa03311feb0aeeb3854228a29d1ff95a"
+    },
+    {
+      "title": "Theory of Constraints and MBFC + SH: Improving What Matters Most",
+      "date": "2027-10-04",
+      "caption": "Theory of Constraints and MBFC + SH: Improving What Matters Most\n\nImproving every department does not necessarily improve the system. Theory of Constraints directs attention to the limiting condition. MBFC + SH helps evaluate the broader consequences of the decision.\n\nRead the full article: https://mbfcsh.com/article-theory-of-constraints-and-mbfc-sh-improving-what-matters-most.html\n\nMBFC + SH | Many methods. Common direction.\n\n#TheoryOfConstraints #ContinuousImprovement #Operations",
+      "coverPath": "images/articles/theory-of-constraints-and-mbfc-sh-improving-what-matters-most.webp",
+      "articleUrl": "https://mbfcsh.com/article-theory-of-constraints-and-mbfc-sh-improving-what-matters-most.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "5ff375782cbdd7da009b34d00f84b6b3168a12ce"
+    },
+    {
+      "title": "When Improving One Department Makes the Company Worse",
+      "date": "2027-10-06",
+      "caption": "When Improving One Department Makes the Company Worse\n\nAn engineering department releases more drawings. Production waits for prerequisites. The engineering metric improves while the total work required to deliver a customer order may increase.\n\nA department is not the business.\n\nRead the full article: https://mbfcsh.com/article-when-improving-one-department-makes-the-company-worse.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Operations #DecisionMaking #Leadership",
+      "coverPath": "images/articles/when-improving-one-department-makes-the-company-worse.webp",
+      "articleUrl": "https://mbfcsh.com/article-when-improving-one-department-makes-the-company-worse.html",
+      "coverTheme": "charcoal",
+      "coverSha": "52e1187234438e3f1e0b9481a944aa9bbad8c618"
+    },
+    {
+      "title": "Six Sigma and MBFC + SH: When Better Quality Creates Greater Value",
+      "date": "2027-10-11",
+      "caption": "Six Sigma and MBFC + SH: When Better Quality Creates Greater Value\n\nSix Sigma offers a disciplined way to understand variation and defects. MBFC + SH helps determine which quality opportunities matter, what they will change and whether their benefits can be sustained.\n\nRead the full article: https://mbfcsh.com/article-six-sigma-and-mbfc-sh-when-better-quality-creates-greater-value.html\n\nMBFC + SH | Many methods. Common direction.\n\n#SixSigma #QualityManagement #ContinuousImprovement",
+      "coverPath": "images/articles/six-sigma-and-mbfc-sh-when-better-quality-creates-greater-value.webp",
+      "articleUrl": "https://mbfcsh.com/article-six-sigma-and-mbfc-sh-when-better-quality-creates-greater-value.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "20c8b29259051b92b832a0617cf70c23a31adfb2"
+    },
+    {
+      "title": "When Perfect Quality Is Not the Right Objective",
+      "date": "2027-10-13",
+      "caption": "When Perfect Quality Is Not the Right Objective\n\nMeeting every required product and safety specification is essential. But additional precision beyond justified requirements may not create additional customer value. Where should the next improvement resource go?\n\nRead the full article: https://mbfcsh.com/article-when-perfect-quality-is-not-the-right-objective.html\n\nMBFC + SH | Many methods. Common direction.\n\n#QualityManagement #Manufacturing #DecisionMaking",
+      "coverPath": "images/articles/when-perfect-quality-is-not-the-right-objective.webp",
+      "articleUrl": "https://mbfcsh.com/article-when-perfect-quality-is-not-the-right-objective.html",
+      "coverTheme": "charcoal",
+      "coverSha": "81309f44da59a4dc8204759a04ea79bc040b3299"
+    },
+    {
+      "title": "Agile and MBFC + SH: Adapting Without Losing Direction",
+      "date": "2027-10-18",
+      "caption": "Agile and MBFC + SH: Adapting Without Losing Direction\n\nAgile helps organizations incorporate learning into the work. Adaptation creates value when evidence changes the approach without obscuring the purpose of the initiative.\n\nRead the full article: https://mbfcsh.com/article-agile-and-mbfc-sh-adapting-without-losing-direction.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Agile #BusinessStrategy #OrganizationalLearning",
+      "coverPath": "images/articles/agile-and-mbfc-sh-adapting-without-losing-direction.webp",
+      "articleUrl": "https://mbfcsh.com/article-agile-and-mbfc-sh-adapting-without-losing-direction.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "ddacbfa874eb54fe4f637879846099875169d042"
+    },
+    {
+      "title": "Ask Before You Answer",
+      "date": "2027-10-20",
+      "caption": "Ask Before You Answer\n\nA leader may recognize the answer immediately. Sometimes a thoughtful question creates more lasting capability than giving the answer. A chapter from Leadership Leverage.\n\nRead the full article: https://mbfcsh.com/article-ask-before-you-answer.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Leadership #Coaching #EmployeeDevelopment",
+      "coverPath": "images/articles/ask-before-you-answer.webp",
+      "articleUrl": "https://mbfcsh.com/article-ask-before-you-answer.html",
+      "coverTheme": "deep purple",
+      "coverSha": "fbb171e400ef99c66376bd06871b04a05f535efb"
+    },
+    {
+      "title": "Systems Thinking and MBFC + SH: Making System-Wide Improvement Practical",
+      "date": "2027-10-25",
+      "caption": "Systems Thinking and MBFC + SH: Making System-Wide Improvement Practical\n\nThe organization is more than the performance of its departments. Systems thinking reveals relationships and feedback; MBFC + SH provides a shared language for evaluating decisions about those relationships.\n\nRead the full article: https://mbfcsh.com/article-systems-thinking-and-mbfc-sh-making-system-wide-improvement-practical.html\n\nMBFC + SH | Many methods. Common direction.\n\n#SystemsThinking #DecisionMaking #OrganizationalDesign",
+      "coverPath": "images/articles/systems-thinking-and-mbfc-sh-making-system-wide-improvement-practical.webp",
+      "articleUrl": "https://mbfcsh.com/article-systems-thinking-and-mbfc-sh-making-system-wide-improvement-practical.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "a96d901043d21e36453d34090235fd7f2cfffbae"
+    },
+    {
+      "title": "Why Artificial Intelligence Cannot Fix a Poorly Designed Organization",
+      "date": "2027-10-27",
+      "caption": "Why Artificial Intelligence Cannot Fix a Poorly Designed Organization\n\nAI can help people perform useful work and improve decisions. It can also accelerate poorly chosen activities. Before deploying a tool, determine what judgment and outcome it should support.\n\nRead the full article: https://mbfcsh.com/article-why-artificial-intelligence-cannot-fix-a-poorly-designed-organization.html\n\nMBFC + SH | Many methods. Common direction.\n\n#ArtificialIntelligence #BusinessStrategy #OrganizationalDesign",
+      "coverPath": "images/articles/why-artificial-intelligence-cannot-fix-a-poorly-designed-organization.webp",
+      "articleUrl": "https://mbfcsh.com/article-why-artificial-intelligence-cannot-fix-a-poorly-designed-organization.html",
+      "coverTheme": "charcoal",
+      "coverSha": "c1383a32aab0465ec58413c399d1d1cc029c0152"
+    },
+    {
+      "title": "Total Quality Management and MBFC + SH: Quality Beyond the Product",
+      "date": "2027-11-01",
+      "caption": "Total Quality Management and MBFC + SH: Quality Beyond the Product\n\nProduct conformance is essential, but quality also depends on the information, handoffs, decisions and organizational conditions behind the product. TQM and MBFC + SH connect those responsibilities.\n\nRead the full article: https://mbfcsh.com/article-total-quality-management-and-mbfc-sh-quality-beyond-the-product.html\n\nMBFC + SH | Many methods. Common direction.\n\n#QualityManagement #ContinuousImprovement #CustomerExperience",
+      "coverPath": "images/articles/total-quality-management-and-mbfc-sh-quality-beyond-the-product.webp",
+      "articleUrl": "https://mbfcsh.com/article-total-quality-management-and-mbfc-sh-quality-beyond-the-product.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "a6e0f39f2a6a79b0ea82b5f40ab5fa00a6234e27"
+    },
+    {
+      "title": "When Technology Makes the Wrong Work Easier",
+      "date": "2027-11-03",
+      "caption": "When Technology Makes the Wrong Work Easier\n\nDigitizing an approval, reconciliation or report can make it easier to perform. Before investing, determine whether the activity still serves a useful purpose.\n\nRead the full article: https://mbfcsh.com/article-when-technology-makes-the-wrong-work-easier.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Technology #DigitalTransformation #ProcessImprovement",
+      "coverPath": "images/articles/when-technology-makes-the-wrong-work-easier.webp",
+      "articleUrl": "https://mbfcsh.com/article-when-technology-makes-the-wrong-work-easier.html",
+      "coverTheme": "charcoal",
+      "coverSha": "d63b5ee6f7bcd7daf286181e1201513ffa7e12d6"
+    },
+    {
+      "title": "Operational Excellence and MBFC + SH: Excellence Toward What End?",
+      "date": "2027-11-08",
+      "caption": "Operational Excellence and MBFC + SH: Excellence Toward What End?\n\nOperational excellence is not the number of methods, meetings or standards an organization has adopted. It is the value the organization can reliably deliver and the capabilities it can sustain.\n\nRead the full article: https://mbfcsh.com/article-operational-excellence-and-mbfc-sh-excellence-toward-what-end.html\n\nMBFC + SH | Many methods. Common direction.\n\n#OperationalExcellence #Leadership #ContinuousImprovement",
+      "coverPath": "images/articles/operational-excellence-and-mbfc-sh-excellence-toward-what-end.webp",
+      "articleUrl": "https://mbfcsh.com/article-operational-excellence-and-mbfc-sh-excellence-toward-what-end.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "a555d007c4be44af5fa9b7d15895340fc94ec683"
+    },
+    {
+      "title": "MBFC + SH in Action",
+      "date": "2027-11-10",
+      "caption": "MBFC + SH in Action\n\nThe machine everyone wanted was not necessarily the investment the organization needed. Real-world examples from The Improvement Compass demonstrate the practical value of examining friction and the system.\n\nRead the full article: https://mbfcsh.com/article-mbfc-sh-in-action.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Manufacturing #ContinuousImprovement #Operations",
+      "coverPath": "images/articles/mbfc-sh-in-action.webp",
+      "articleUrl": "https://mbfcsh.com/article-mbfc-sh-in-action.html",
+      "coverTheme": "forest green",
+      "coverSha": "ebdf8f477a542df2da6bbeae451a6ed17269b35e"
+    },
+    {
+      "title": "Kaizen and MBFC + SH: Making Every Small Improvement Count",
+      "date": "2027-11-15",
+      "caption": "Kaizen and MBFC + SH: Making Every Small Improvement Count\n\nKaizen helps people close to the work identify and address unnecessary difficulty. MBFC + SH helps ensure that incremental changes accumulate in a useful direction rather than creating new obligations.\n\nRead the full article: https://mbfcsh.com/article-kaizen-and-mbfc-sh-making-every-small-improvement-count.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Kaizen #ContinuousImprovement #Leadership",
+      "coverPath": "images/articles/kaizen-and-mbfc-sh-making-every-small-improvement-count.webp",
+      "articleUrl": "https://mbfcsh.com/article-kaizen-and-mbfc-sh-making-every-small-improvement-count.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "abfd7e77be7bf5e6504418c4e4374a4e1ee92856"
+    },
+    {
+      "title": "When Organizations Confuse Transformation With Progress",
+      "date": "2027-11-17",
+      "caption": "When Organizations Confuse Transformation With Progress\n\nTransformation is visible through new systems, plans and organizational structures. Progress is the improvement in outcomes and capability those changes actually produce.\n\nRead the full article: https://mbfcsh.com/article-when-organizations-confuse-transformation-with-progress.html\n\nMBFC + SH | Many methods. Common direction.\n\n#ChangeManagement #BusinessStrategy #Leadership",
+      "coverPath": "images/articles/when-organizations-confuse-transformation-with-progress.webp",
+      "articleUrl": "https://mbfcsh.com/article-when-organizations-confuse-transformation-with-progress.html",
+      "coverTheme": "charcoal",
+      "coverSha": "b471d830b75cc665932dc4c4bf13f03e58b2fc99"
+    },
+    {
+      "title": "Safety Management and MBFC + SH: Why Safety Belongs Inside Every Decision",
+      "date": "2027-11-29",
+      "caption": "Safety Management and MBFC + SH: Why Safety Belongs Inside Every Decision\n\nSafety belongs inside operational and economic decisions, not after them. Required protections are boundaries, not items to trade against speed or cost. Good design can make safe and productive work reinforce one another.\n\nRead the full article: https://mbfcsh.com/article-safety-management-and-mbfc-sh-why-safety-belongs-inside-every-decision.html\n\nMBFC + SH | Many methods. Common direction.\n\n#WorkplaceSafety #Operations #ContinuousImprovement",
+      "coverPath": "images/articles/safety-management-and-mbfc-sh-why-safety-belongs-inside-every-decision.webp",
+      "articleUrl": "https://mbfcsh.com/article-safety-management-and-mbfc-sh-why-safety-belongs-inside-every-decision.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "27003dfda2969e259d86944d7b3a57340173fa94"
+    },
+    {
+      "title": "The Decisions That Endure",
+      "date": "2027-12-01",
+      "caption": "The Decisions That Endure\n\nSome strategic decisions preserve a purpose over decades while the methods of pursuing it evolve. A chapter from The Decision Lens explores what enduring commitments can mean.\n\nRead the full article: https://mbfcsh.com/article-the-decisions-that-endure.html\n\nMBFC + SH | Many methods. Common direction.\n\n#BusinessStrategy #Leadership #OrganizationalCulture",
+      "coverPath": "images/articles/the-decisions-that-endure.webp",
+      "articleUrl": "https://mbfcsh.com/article-the-decisions-that-endure.html",
+      "coverTheme": "navy blue",
+      "coverSha": "ea6134c640278e78e0731062be3e7b4e58f60265"
+    },
+    {
+      "title": "Customer Experience and MBFC + SH: Removing Friction Where It Matters",
+      "date": "2027-12-06",
+      "caption": "Customer Experience and MBFC + SH: Removing Friction Where It Matters\n\nThe fastest customer service team may still be compensating for friction customers should never have experienced. Customer experience and MBFC + SH help examine the whole service relationship.\n\nRead the full article: https://mbfcsh.com/article-customer-experience-and-mbfc-sh-removing-friction-where-it-matters.html\n\nMBFC + SH | Many methods. Common direction.\n\n#CustomerExperience #BusinessStrategy #ProcessImprovement",
+      "coverPath": "images/articles/customer-experience-and-mbfc-sh-removing-friction-where-it-matters.webp",
+      "articleUrl": "https://mbfcsh.com/article-customer-experience-and-mbfc-sh-removing-friction-where-it-matters.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "98bec67e7bc92962bad30835372ea713c68debda"
+    },
+    {
+      "title": "Why Your Organization Needs to Retire Old Decisions",
+      "date": "2027-12-08",
+      "caption": "Why Your Organization Needs to Retire Old Decisions\n\nA control, report or temporary arrangement can become a permanent obligation after the conditions that justified it have changed. The question is what value the arrangement still creates.\n\nRead the full article: https://mbfcsh.com/article-why-your-organization-needs-to-retire-old-decisions.html\n\nMBFC + SH | Many methods. Common direction.\n\n#OrganizationalDesign #ProcessImprovement #Leadership",
+      "coverPath": "images/articles/why-your-organization-needs-to-retire-old-decisions.webp",
+      "articleUrl": "https://mbfcsh.com/article-why-your-organization-needs-to-retire-old-decisions.html",
+      "coverTheme": "charcoal",
+      "coverSha": "e5eaf0db4125f23c0286ee56e2751add05c2f0e1"
+    },
+    {
+      "title": "Project Management and MBFC + SH: Delivering More Than the Project",
+      "date": "2027-12-13",
+      "caption": "Project Management and MBFC + SH: Delivering More Than the Project\n\nDelivering the agreed project matters. The organization should also understand the value the result creates, the capability it develops, and the decisions necessary to sustain it.\n\nRead the full article: https://mbfcsh.com/article-project-management-and-mbfc-sh-delivering-more-than-the-project.html\n\nMBFC + SH | Many methods. Common direction.\n\n#ProjectManagement #BusinessStrategy #Leadership",
+      "coverPath": "images/articles/project-management-and-mbfc-sh-delivering-more-than-the-project.webp",
+      "articleUrl": "https://mbfcsh.com/article-project-management-and-mbfc-sh-delivering-more-than-the-project.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "175982aecd60d81b17dd1510b7f40673e128861c"
+    },
+    {
+      "title": "The Year-End Review That Looks Forward",
+      "date": "2027-12-15",
+      "caption": "The Year-End Review That Looks Forward\n\nA year-end review should do more than describe financial performance and completed projects. Ask what the organization learned, what it can now do better, and what deserves its next commitment.\n\nRead the full article: https://mbfcsh.com/article-the-year-end-review-that-looks-forward.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Leadership #BusinessStrategy #ContinuousImprovement",
+      "coverPath": "images/articles/the-year-end-review-that-looks-forward.webp",
+      "articleUrl": "https://mbfcsh.com/article-the-year-end-review-that-looks-forward.html",
+      "coverTheme": "charcoal",
+      "coverSha": "c3e0d73525f100bc5c938f0aba9f893cd1f49c4e"
+    },
+    {
+      "title": "The Balanced Scorecard and MBFC + SH: Connecting Measurement to Judgment",
+      "date": "2027-12-20",
+      "caption": "The Balanced Scorecard and MBFC + SH: Connecting Measurement to Judgment\n\nThe Balanced Scorecard connects measures to strategic objectives. The MBFC + SH Decision Test connects individual decisions to their wider consequences. Neither eliminates the need for judgment.\n\nRead the full article: https://mbfcsh.com/article-the-balanced-scorecard-and-mbfc-sh-connecting-measurement-to-judgment.html\n\nMBFC + SH | Many methods. Common direction.\n\n#BalancedScorecard #PerformanceManagement #DecisionMaking",
+      "coverPath": "images/articles/the-balanced-scorecard-and-mbfc-sh-connecting-measurement-to-judgment.webp",
+      "articleUrl": "https://mbfcsh.com/article-the-balanced-scorecard-and-mbfc-sh-connecting-measurement-to-judgment.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "6296832d0e88bace5b18c62154b2371a4a7e8c12"
+    },
+    {
+      "title": "Build What Outlives You",
+      "date": "2027-12-22",
+      "caption": "Build What Outlives You\n\nThe highest form of leadership leverage may become difficult to trace. People who were developed become the developers of others. A personal and community-centered chapter from Leadership Leverage.\n\nRead the full article: https://mbfcsh.com/article-build-what-outlives-you.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Leadership #Mentoring #EmployeeDevelopment",
+      "coverPath": "images/articles/build-what-outlives-you.webp",
+      "articleUrl": "https://mbfcsh.com/article-build-what-outlives-you.html",
+      "coverTheme": "deep purple",
+      "coverSha": "28e94a87b76632169ad0625b2094cd60380549c7"
+    },
+    {
+      "title": "Total Productive Maintenance and MBFC + SH: Reliability Beyond the Equipment",
+      "date": "2027-12-27",
+      "caption": "Total Productive Maintenance and MBFC + SH: Reliability Beyond the Equipment\n\nTPM helps organizations prevent equipment losses through shared responsibility. MBFC + SH helps connect that reliability to the actual requirements of the system and the people it serves.\n\nRead the full article: https://mbfcsh.com/article-total-productive-maintenance-and-mbfc-sh-reliability-beyond-the-equipment.html\n\nMBFC + SH | Many methods. Common direction.\n\n#Maintenance #Manufacturing #OperationalExcellence",
+      "coverPath": "images/articles/total-productive-maintenance-and-mbfc-sh-reliability-beyond-the-equipment.webp",
+      "articleUrl": "https://mbfcsh.com/article-total-productive-maintenance-and-mbfc-sh-reliability-beyond-the-equipment.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "7afac35ed1b1231ff07e5512123cc6217c3aeaf4"
+    },
+    {
+      "title": "Hoshin Kanri and MBFC + SH: Turning Strategic Direction Into Everyday Decisions",
+      "date": "2027-12-29",
+      "caption": "Hoshin Kanri and MBFC + SH: Turning Strategic Direction Into Everyday Decisions\n\nHoshin Kanri connects strategy with everyday action. MBFC + SH helps people evaluate those actions in a common language, balancing outcomes and reducing friction while preserving essential boundaries.\n\nRead the full article: https://mbfcsh.com/article-hoshin-kanri-and-mbfc-sh-turning-strategic-direction-into-everyday-decisions.html\n\nMBFC + SH | Many methods. Common direction.\n\n#HoshinKanri #BusinessStrategy #Leadership",
+      "coverPath": "images/articles/hoshin-kanri-and-mbfc-sh-turning-strategic-direction-into-everyday-decisions.webp",
+      "articleUrl": "https://mbfcsh.com/article-hoshin-kanri-and-mbfc-sh-turning-strategic-direction-into-everyday-decisions.html",
+      "coverTheme": "deep bronze",
+      "coverSha": "c7419f8259ff1124469fcd6f348cfd249276112f"
+    }
+  ]
+}
